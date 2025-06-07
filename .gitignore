@@ -5,8 +5,6 @@
 /web/storage/db.sqlite
 /web/vendor
 /web/composer.lock
-.env
-.env.*
 !.env.example
 !.env.testing
 web/.phpunit.result.cache
@@ -19,8 +17,11 @@ yarn-error.log
 **/node_modules
 
 .idea
-.vscode
 
 # Ignore shopify files created during app dev
 .shopify/*
 .shopify.lock
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
